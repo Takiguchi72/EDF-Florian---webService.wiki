@@ -4,7 +4,7 @@ Voici les fonctions que contient ce fichier :
 > Retourne l'adresse du serveur PostgreSQL
 > @return [String] L'adresse du serveur PostgreSQL
 function getHote()
-{\
+{  
     return "localhost";
 
 }
