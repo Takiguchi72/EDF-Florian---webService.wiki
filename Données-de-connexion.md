@@ -1,6 +1,7 @@
-Ce fichier doit figurer à la racine du projet, et il contient des fonctions retournant les données de connexion au serveur PostgreSQL.
+Vous devez créer un fichier nommé "BddConnexion.php".  
+Ce fichier doit figurer à la racine du projet, et doit contenir des fonctions retournant les données de connexion au serveur PostgreSQL.
   
-Voici les fonctions que contient ce fichier :  
+Voici le contenu générique de ce fichier :  
   
     /**
      * Retourne l'adresse du serveur PostgreSQL
