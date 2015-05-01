@@ -3,12 +3,12 @@ Dans ce fichier doivent figurer des fonctions qui contiennent vos données de co
   
 Voici les fonctions que contient ce fichier :  
   
-> Retourne l'adresse du serveur PostgreSQL  
-> @return [String] L'adresse du serveur PostgreSQL
-function getHote()  
-{  
-    return "localhost";  
-}  
+    Retourne l'adresse du serveur PostgreSQL  
+    @return [String] L'adresse du serveur PostgreSQL
+    function getHote()  
+    {  
+        return "localhost";  
+    }  
   
 > Retourne le port de connexion du serveur PostgreSQL  
 > @return [String] Le port  
