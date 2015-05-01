@@ -5,8 +5,11 @@ Voici les fonctions que contient ce fichier :
 > @return [String] L'adresse du serveur PostgreSQL
 function getHote()
 {
+
     return "localhost";
-}//fin getHote
+
+}
+
 
 > Retourne le port de connexion du serveur PostgreSQL
 > @return [String] Le port
